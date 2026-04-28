@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "GreenHour (local – Docker DB)",
+      "request": "launch",
+      "mainClass": "dk.greenhour.GreenHourApplication",
+      "projectName": "greenhour",
+      "vmArgs": "-Dspring.profiles.active=local",
+      "console": "integratedTerminal"
+    }
+  ]
+}

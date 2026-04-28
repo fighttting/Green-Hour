@@ -1,0 +1,117 @@
+/* ─────────────────────────────────────────────
+   Green Hour – global styles
+   Extends Bootstrap 5 with the Green Hour brand
+   ───────────────────────────────────────────── */
+
+:root {
+    --gh-green:        #2d7a3a;
+    --gh-green-light:  #4caf50;
+    --gh-green-pale:   #e8f5e9;
+    --gh-yellow:       #f9a825;
+    --gh-red:          #c62828;
+    --gh-dark:         #1b2e1e;
+    --gh-card-shadow:  0 2px 12px rgba(45,122,58,.10);
+}
+
+/* ── Navbar ─────────────────────────────────── */
+.navbar-gh {
+    background-color: var(--gh-dark);
+    border-bottom: 3px solid var(--gh-green-light);
+}
+.navbar-gh .navbar-brand {
+    color: var(--gh-green-light);
+    font-weight: 700;
+    font-size: 1.4rem;
+    letter-spacing: .5px;
+}
+.navbar-gh .nav-link {
+    color: #c8e6c9 !important;
+    transition: color .2s;
+}
+.navbar-gh .nav-link:hover,
+.navbar-gh .nav-link.active {
+    color: var(--gh-green-light) !important;
+}
+
+/* ── Page background ────────────────────────── */
+body {
+    background-color: #f4faf4;
+    color: #1b2e1e;
+}
+
+/* ── Cards ──────────────────────────────────── */
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: var(--gh-card-shadow);
+}
+.card-header-gh {
+    background-color: var(--gh-green);
+    color: #fff;
+    border-radius: 12px 12px 0 0 !important;
+    font-weight: 600;
+}
+
+/* ── Traffic light badges ───────────────────── */
+.badge-GREEN  { background-color: var(--gh-green-light); color: #fff; }
+.badge-YELLOW { background-color: var(--gh-yellow);      color: #fff; }
+.badge-RED    { background-color: var(--gh-red);          color: #fff; }
+
+/* Traffic-light row highlight in forecast table */
+.row-GREEN  { background-color: #e8f5e9; }
+.row-YELLOW { background-color: #fff9c4; }
+.row-RED    { background-color: #ffebee; }
+
+/* ── Stat cards (dashboard) ─────────────────── */
+.stat-card {
+    border-radius: 12px;
+    padding: 1.4rem 1.6rem;
+    color: #fff;
+    box-shadow: var(--gh-card-shadow);
+}
+.stat-card.green  { background: linear-gradient(135deg, #2d7a3a, #4caf50); }
+.stat-card.yellow { background: linear-gradient(135deg, #f57f17, #f9a825); }
+.stat-card.blue   { background: linear-gradient(135deg, #1565c0, #42a5f5); }
+.stat-card.dark   { background: linear-gradient(135deg, #1b2e1e, #2d7a3a); }
+.stat-card .stat-value { font-size: 2rem; font-weight: 700; }
+.stat-card .stat-label { font-size: .85rem; opacity: .88; }
+
+/* ── Buttons ────────────────────────────────── */
+.btn-gh {
+    background-color: var(--gh-green);
+    border-color: var(--gh-green);
+    color: #fff;
+}
+.btn-gh:hover {
+    background-color: var(--gh-green-light);
+    border-color: var(--gh-green-light);
+    color: #fff;
+}
+
+/* ── Section headings ───────────────────────── */
+.section-title {
+    color: var(--gh-green);
+    font-weight: 700;
+    border-left: 4px solid var(--gh-green-light);
+    padding-left: .75rem;
+    margin-bottom: 1.25rem;
+}
+
+/* ── Footer ─────────────────────────────────── */
+.footer-gh {
+    background-color: var(--gh-dark);
+    color: #a5d6a7;
+    font-size: .85rem;
+    padding: 1rem 0;
+    margin-top: 3rem;
+}
+
+/* ── Loading spinner ────────────────────────── */
+.spinner-gh {
+    color: var(--gh-green);
+}
+
+/* ── Forecast chart canvas ──────────────────── */
+#forecastChart {
+    max-height: 340px;
+}
